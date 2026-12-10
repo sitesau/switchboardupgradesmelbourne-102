@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1190,
+  "structure": "umbrella",
+  "slug": "switchboardupgradesmelbourne-102",
+  "project": "switchboard-upgrades-melbourne-timeline-2383e6fc9dbc6e83c9510ed",
+  "parent_t1_ref": "switchboardupgradesmelbourne-150",
+  "node_role": "feeder",
+  "money_target": "switchboardupgradesmelbourne.au",
+  "primary_kw": "switchboard upgrades melbourne timeline",
+  "intended_url": "https://sites-e470-2.web.app/switchboard-upgrades-melbourne-timeline-2383e6fc9dbc6e83c9510ed/",
+  "tier": "T2",
+  "writeback_nonce": "c7083f0aa6d9f208",
+  "links": [
+    {
+      "target_url": "http://switchboard-upgrades-melbourne-f7440e3724f72db1e30c300cba802c4f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "a guide to switchboard upgrades melbourne",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
